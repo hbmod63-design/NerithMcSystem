@@ -1,0 +1,15 @@
+cooldown-seconds: 3
+
+kill-title: "&a&l⚔"
+die-title: "&a&l☠"
+
+kill-message: "&aYou Eliminated &f%Player%"
+die-message: "&aYou were Eliminated by &f%Player%"
+
+chat-cooldown-message: "&cPlease wait %Seconds% seconds before chatting again!"
+command-cooldown-message: "&cPlease wait %Seconds% seconds before using another command!"
+
+cobweb-fix:
+  # Raises the server's "moved wrongly" threshold so entering cobwebs doesn't rubber-band you.
+  # Default in Spigot is 0.0625. Set to 0 to disable.
+  moved-wrongly-threshold: 2.0
